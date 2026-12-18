@@ -1,0 +1,8 @@
+Name isTest
+Log ::Updated the issue of the program related to the input as update log full was only taking inputed corrected it by getline feature
+Name isTest
+Log ::renamed the file and remove the duplicate copy of the  data.txt file
+Name isTest
+Log ::checking the reading of the updated log
+Name isTest
+Log ::combining all the codes into a function so to manage it efficiently
