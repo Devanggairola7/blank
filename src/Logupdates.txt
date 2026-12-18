@@ -6,3 +6,5 @@ Name isTest
 Log ::checking the reading of the updated log
 Name isTest
 Log ::combining all the codes into a function so to manage it efficiently
+Name isTest
+Log ::Created up the access class and has two namely classes user and admin to access different features IDK what am I creating at this point.. SO BARE with me for now my laptop most probably connect it with a database namely sql and then trying to work with it can be said AS inventory management system

@@ -42,7 +42,25 @@ void rwlog(Card &s){
         file.close();
     }
 }
-
+class Access{
+    private:
+    string name;
+    int id;
+    public:
+    Access(string y,int x){
+        name=y;
+        id=x;
+    }
+};
+class User:public Access{
+    private:
+    bool flag=false;
+    public:
+    // Adding the test case to verify that name is present in the file as user
+};
+class Admin:public Access{
+    // Adding the test case to verify that name is in the admin list
+};
 int main(){
     Card obj("Test",404);
     rwlog(obj);
